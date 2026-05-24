@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Suraksha</h1>
-<h3 align="center">A passionate developer</h3>
+<h3 align="center">A passionate frontend developer</h3>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=Suraksha-13&label=Profile%20views&color=0e75b6&style=flat" alt="Suraksha-13" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=Suraksha-13&theme=dracula" alt="Suraksha-13" /></a> </p>
